@@ -1,0 +1,9 @@
+region,season,rainfall_mm,normal_rainfall_mm,rainfall_deficit_pct,max_temp_c,heatwave_days,drought_index,flood_risk_score,soil_moisture_pct
+Vidarbha (MH),Kharif-Rabi 2026,510,880,42.0,43.5,19,0.78,0.12,21.0
+Marathwada (MH),Kharif-Rabi 2026,430,780,44.9,42.8,16,0.81,0.1,19.5
+Bundelkhand (UP/MP),Kharif-Rabi 2026,490,840,41.7,44.2,22,0.76,0.15,20.0
+Malwa Plateau (MP),Kharif-Rabi 2026,790,910,13.2,40.5,10,0.34,0.25,42.0
+Punjab Plains (PB),Kharif-Rabi 2026,540,640,15.6,43.0,15,0.28,0.22,54.0
+Cauvery Delta (TN),Kharif-Rabi 2026,620,920,32.6,38.5,8,0.56,0.3,33.0
+Telangana Deccan (TS),Kharif-Rabi 2026,610,820,25.6,42.1,14,0.52,0.2,31.0
+Coastal Odisha (OD),Kharif-Rabi 2026,1540,1180,-30.5,37.2,6,0.14,0.84,78.0

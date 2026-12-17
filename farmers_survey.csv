@@ -1,0 +1,161 @@
+farmer_id,name,region,primary_crop,farm_size_acres,irrigation_type,dependents,insurance_enrolled,crop_loss_pct,input_cost_spike_pct,outstanding_loan_inr,debt_to_income_ratio,survey_note,distress_label
+F101,Prakash Naidu,Cauvery Delta (TN),Paddy (Rice),4.9,Rainfed,4,1,34.7,18.8,112681,1.05,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F102,Gurpreet Yadav,Malwa Plateau (MP),Onion,4.4,Borewell,2,0,26.2,23.6,319451,1.95,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F103,Balwinder Murugan,Coastal Odisha (OD),Groundnut,10.7,Borewell,3,0,41.8,33.6,525743,1.59,Input prices increased; waiting for MSP procurement slot to open.,1
+F104,Subhash Naidu,Bundelkhand (UP/MP),Mustard,6.3,Borewell,8,0,24.0,10.5,163522,0.96,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F105,Usha Naidu,Vidarbha (MH),Tur (Pigeon Pea),8.9,Borewell,6,1,39.7,13.8,166713,1.12,Good soil moisture and stable market price this cycle.,0
+F106,Devendra Patil,Bundelkhand (UP/MP),Mustard,11.0,Canal/Drip,4,1,21.1,21.7,380176,0.88,Good soil moisture and stable market price this cycle.,0
+F107,Babu Singh,Cauvery Delta (TN),Sugarcane,1.0,Canal/Drip,8,1,21.5,28.7,30450,0.87,Adequate irrigation and timely MSP sale kept income stable.,0
+F108,Harpreet Jadhav,Bundelkhand (UP/MP),Mustard,6.1,Borewell,4,0,15.3,7.6,303409,1.39,Good soil moisture and stable market price this cycle.,0
+F109,Suresh Murugan,Cauvery Delta (TN),Sugarcane,10.9,Rainfed,3,0,28.7,32.2,248883,1.14,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F110,Manoj Gowda,Marathwada (MH),Cotton,10.4,Rainfed,3,0,39.0,23.0,459911,1.67,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F111,Shanti Patel,Telangana Deccan (TS),Cotton,1.9,Borewell,4,0,8.3,25.0,31885,0.68,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F112,Kavita Deshmukh,Marathwada (MH),Cotton,2.9,Borewell,3,0,38.5,28.7,189661,2.08,Input costs doubled while market rate fell; worried about next sowing season.,1
+F113,Anitha Sharma,Vidarbha (MH),Cotton,11.2,Canal/Drip,3,0,7.4,24.1,330258,1.3,Input prices increased; waiting for MSP procurement slot to open.,0
+F114,Suresh Patel,Punjab Plains (PB),Paddy (Rice),8.6,Borewell,8,1,12.6,16.9,167780,0.57,Good soil moisture and stable market price this cycle.,0
+F115,Prakash Kaur,Vidarbha (MH),Cotton,7.3,Borewell,8,0,50.8,25.7,227982,2.0,Crop withered during flowering; local mandi offered far below MSP.,1
+F116,Prakash Singh,Malwa Plateau (MP),Onion,7.5,Borewell,5,1,8.0,18.9,357414,1.61,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F117,Devendra Chauhan,Punjab Plains (PB),Paddy (Rice),4.3,Borewell,2,0,3.6,14.0,146571,0.97,Adequate irrigation and timely MSP sale kept income stable.,0
+F118,Harpreet Kaur,Marathwada (MH),Cotton,4.9,Rainfed,8,0,42.4,46.5,261695,1.98,Input costs doubled while market rate fell; worried about next sowing season.,1
+F119,Kamala Naidu,Bundelkhand (UP/MP),Tur (Pigeon Pea),2.1,Rainfed,6,0,47.9,28.1,61926,1.05,Input costs doubled while market rate fell; worried about next sowing season.,1
+F120,Nirmala Patil,Vidarbha (MH),Cotton,7.9,Canal/Drip,2,0,31.3,9.3,341748,1.53,Borrowed from informal lender after consecutive yield drops; high household stress.,1
+F121,Usha Chauhan,Marathwada (MH),Cotton,11.4,Borewell,3,0,47.4,11.7,461681,2.03,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F122,Manoj Verma,Malwa Plateau (MP),Onion,3.6,Rainfed,8,1,43.1,4.8,162856,2.28,Yield lower than last year due to heat spells; managing through cooperative credit.,0
+F123,Prakash Deshmukh,Telangana Deccan (TS),Cotton,2.8,Canal/Drip,8,1,26.6,5.0,146169,1.53,Adequate irrigation and timely MSP sale kept income stable.,0
+F124,Babu Naidu,Coastal Odisha (OD),Paddy (Rice),3.0,Canal/Drip,4,0,33.7,15.8,110515,1.56,Adequate irrigation and timely MSP sale kept income stable.,0
+F125,Suresh Kaur,Cauvery Delta (TN),Groundnut,6.5,Borewell,8,0,32.7,20.3,371217,1.62,Input prices increased; waiting for MSP procurement slot to open.,1
+F126,Devendra Yadav,Telangana Deccan (TS),Paddy (Rice),9.0,Rainfed,6,1,51.4,34.8,285068,1.52,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F127,Prakash Mohanty,Cauvery Delta (TN),Sugarcane,1.6,Borewell,4,1,24.7,18.0,69993,1.35,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F128,Meena Patel,Bundelkhand (UP/MP),Wheat,5.5,Canal/Drip,7,1,35.0,32.4,83011,0.66,Adequate irrigation and timely MSP sale kept income stable.,0
+F129,Gurpreet Reddy,Coastal Odisha (OD),Groundnut,5.8,Rainfed,5,1,72.0,18.3,209766,2.03,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F130,Venkatesh Yadav,Malwa Plateau (MP),Onion,4.3,Canal/Drip,3,0,13.1,32.2,237582,1.81,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F131,Subhash Sharma,Telangana Deccan (TS),Paddy (Rice),5.3,Rainfed,7,0,33.9,6.6,158114,1.43,Partial rain deficit affected second crop; seeking irrigation subsidy.,0
+F132,Padma Rao,Vidarbha (MH),Tur (Pigeon Pea),3.6,Canal/Drip,5,0,16.0,24.4,63835,0.48,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F133,Lakshmi Mohanty,Coastal Odisha (OD),Paddy (Rice),9.1,Rainfed,4,1,59.3,15.9,276723,1.88,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F134,Dinesh Rao,Malwa Plateau (MP),Wheat,4.6,Canal/Drip,2,0,14.7,35.8,117153,0.85,Good soil moisture and stable market price this cycle.,0
+F135,Harpreet Jadhav,Vidarbha (MH),Cotton,10.1,Rainfed,8,1,43.4,5.3,295619,1.82,Input prices increased; waiting for MSP procurement slot to open.,1
+F136,Shanti Verma,Telangana Deccan (TS),Chilli,9.2,Borewell,6,1,16.9,22.5,397524,1.24,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F137,Prakash Patel,Coastal Odisha (OD),Paddy (Rice),11.8,Borewell,5,1,39.1,18.8,203588,0.87,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F138,Balwinder Murugan,Malwa Plateau (MP),Wheat,4.5,Borewell,5,0,27.8,19.2,194535,1.31,Adequate irrigation and timely MSP sale kept income stable.,0
+F139,Dinesh Naidu,Marathwada (MH),Sugarcane,1.3,Rainfed,3,0,58.9,22.7,73150,2.09,Crop withered during flowering; local mandi offered far below MSP.,1
+F140,Devendra Jadhav,Cauvery Delta (TN),Paddy (Rice),7.6,Canal/Drip,7,0,33.0,4.0,239264,1.34,Good soil moisture and stable market price this cycle.,0
+F141,Manoj Deshmukh,Telangana Deccan (TS),Chilli,3.0,Borewell,8,1,40.9,31.3,124472,2.25,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F142,Kishan Singh,Cauvery Delta (TN),Groundnut,5.6,Rainfed,6,1,47.8,22.7,157436,1.36,Input prices increased; waiting for MSP procurement slot to open.,1
+F143,Satish Murugan,Telangana Deccan (TS),Cotton,9.0,Canal/Drip,4,1,36.1,14.5,255909,1.03,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F144,Manoj Naidu,Marathwada (MH),Soybean,10.7,Rainfed,5,1,47.8,14.9,381638,1.58,Input prices increased; waiting for MSP procurement slot to open.,1
+F145,Kishan Gowda,Cauvery Delta (TN),Sugarcane,10.7,Borewell,4,1,20.5,21.4,329664,0.98,Adequate irrigation and timely MSP sale kept income stable.,0
+F146,Gurpreet Chauhan,Coastal Odisha (OD),Groundnut,9.7,Rainfed,3,0,55.3,35.3,285810,1.59,Input costs doubled while market rate fell; worried about next sowing season.,1
+F147,Anitha Mohanty,Coastal Odisha (OD),Groundnut,4.2,Rainfed,7,0,64.6,29.6,126450,2.05,Borrowed from informal lender after consecutive yield drops; high household stress.,1
+F148,Arjun Gowda,Marathwada (MH),Cotton,4.1,Rainfed,4,0,44.0,20.5,250821,2.27,Crop withered during flowering; local mandi offered far below MSP.,1
+F149,Lakshmi Deshmukh,Marathwada (MH),Cotton,7.2,Rainfed,5,0,60.8,20.5,223424,2.28,Borrowed from informal lender after consecutive yield drops; high household stress.,1
+F150,Prakash Sharma,Bundelkhand (UP/MP),Wheat,9.9,Canal/Drip,2,1,42.2,32.4,167185,0.85,Good soil moisture and stable market price this cycle.,0
+F151,Rekha Reddy,Coastal Odisha (OD),Groundnut,10.4,Canal/Drip,4,1,57.4,30.4,532472,2.35,Input prices increased; waiting for MSP procurement slot to open.,1
+F152,Lakshmi Murugan,Bundelkhand (UP/MP),Wheat,2.7,Rainfed,2,0,44.8,12.6,87162,1.6,Input prices increased; waiting for MSP procurement slot to open.,1
+F153,Manoj Mohanty,Punjab Plains (PB),Cotton,7.4,Canal/Drip,3,0,2.0,18.4,284780,1.52,Adequate irrigation and timely MSP sale kept income stable.,0
+F154,Gurpreet Naidu,Punjab Plains (PB),Paddy (Rice),2.2,Borewell,7,0,11.9,33.1,36252,0.4,Good soil moisture and stable market price this cycle.,0
+F155,Kamala Sharma,Vidarbha (MH),Cotton,3.4,Borewell,8,1,79.8,11.2,81900,2.34,Crop withered during flowering; local mandi offered far below MSP.,1
+F156,Meena Gowda,Punjab Plains (PB),Wheat,12.0,Rainfed,8,0,26.7,26.5,314604,0.74,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F157,Rekha Sharma,Punjab Plains (PB),Cotton,11.4,Canal/Drip,6,0,17.6,25.6,758797,1.72,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F158,Kamala Kaur,Telangana Deccan (TS),Cotton,2.9,Rainfed,8,0,30.5,23.0,102235,1.49,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F159,Arjun Singh,Vidarbha (MH),Tur (Pigeon Pea),7.6,Rainfed,3,0,61.9,22.8,177673,1.67,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F160,Shanti Singh,Coastal Odisha (OD),Tur (Pigeon Pea),4.1,Borewell,5,1,49.7,21.2,128494,1.1,Good soil moisture and stable market price this cycle.,0
+F161,Kamala Singh,Marathwada (MH),Soybean,9.5,Canal/Drip,4,1,10.0,21.2,374068,1.12,Good soil moisture and stable market price this cycle.,0
+F162,Satish Rao,Coastal Odisha (OD),Tur (Pigeon Pea),6.2,Rainfed,8,0,45.3,24.2,228576,1.5,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F163,Subhash Patel,Vidarbha (MH),Soybean,9.1,Borewell,8,0,58.0,20.8,451564,1.9,Crop withered during flowering; local mandi offered far below MSP.,1
+F164,Padma Jadhav,Marathwada (MH),Soybean,1.9,Canal/Drip,2,1,16.8,29.0,117286,1.5,Input prices increased; waiting for MSP procurement slot to open.,1
+F165,Arjun Mohanty,Marathwada (MH),Soybean,10.3,Canal/Drip,5,1,14.3,8.5,306034,0.86,Adequate irrigation and timely MSP sale kept income stable.,0
+F166,Harpreet Chauhan,Malwa Plateau (MP),Onion,1.8,Canal/Drip,8,1,21.0,15.0,62135,1.64,Adequate irrigation and timely MSP sale kept income stable.,0
+F167,Devendra Singh,Cauvery Delta (TN),Sugarcane,2.4,Borewell,6,1,30.6,27.1,67456,0.91,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F168,Venkatesh Mohanty,Malwa Plateau (MP),Wheat,7.9,Rainfed,7,0,30.1,4.0,226865,1.08,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F169,Harpreet Patil,Telangana Deccan (TS),Chilli,3.6,Canal/Drip,3,1,22.6,18.6,133199,1.44,Good soil moisture and stable market price this cycle.,0
+F170,Padma Chauhan,Telangana Deccan (TS),Paddy (Rice),0.9,Canal/Drip,8,1,33.8,25.7,16450,0.47,Adequate irrigation and timely MSP sale kept income stable.,0
+F171,Manoj Sharma,Malwa Plateau (MP),Onion,2.9,Rainfed,8,1,10.8,7.5,128181,1.22,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F172,Devendra Naidu,Vidarbha (MH),Tur (Pigeon Pea),4.9,Rainfed,4,0,44.3,25.1,148245,1.4,Partial rain deficit affected second crop; seeking irrigation subsidy.,0
+F173,Satish Jadhav,Bundelkhand (UP/MP),Tur (Pigeon Pea),11.0,Canal/Drip,8,0,42.1,10.2,341305,1.09,Yield lower than last year due to heat spells; managing through cooperative credit.,0
+F174,Kavita Murugan,Cauvery Delta (TN),Paddy (Rice),9.7,Rainfed,6,0,24.0,33.0,339025,1.09,Input prices increased; waiting for MSP procurement slot to open.,1
+F175,Kavita Singh,Coastal Odisha (OD),Paddy (Rice),7.7,Canal/Drip,4,1,32.2,25.2,296904,1.64,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F176,Meena Singh,Vidarbha (MH),Cotton,4.2,Borewell,2,0,27.9,19.9,130276,0.97,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F177,Kavita Chauhan,Telangana Deccan (TS),Chilli,1.9,Borewell,5,1,22.6,35.5,80563,1.73,Input prices increased; waiting for MSP procurement slot to open.,1
+F178,Manoj Patel,Cauvery Delta (TN),Paddy (Rice),5.3,Rainfed,2,1,38.6,18.5,262654,1.49,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F179,Ramesh Naidu,Malwa Plateau (MP),Soybean,9.6,Rainfed,8,1,24.1,28.1,357532,1.66,Good soil moisture and stable market price this cycle.,0
+F180,Anitha Deshmukh,Bundelkhand (UP/MP),Wheat,6.9,Borewell,2,1,39.4,22.3,198610,1.3,Adequate irrigation and timely MSP sale kept income stable.,0
+F181,Shanti Mohanty,Bundelkhand (UP/MP),Mustard,5.5,Rainfed,2,0,51.7,11.4,287686,1.86,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F182,Padma Singh,Coastal Odisha (OD),Tur (Pigeon Pea),11.6,Rainfed,5,1,49.9,23.9,430049,1.32,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F183,Kavita Yadav,Marathwada (MH),Cotton,3.9,Borewell,6,1,29.1,30.3,154812,1.49,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F184,Rekha Gowda,Telangana Deccan (TS),Paddy (Rice),10.7,Rainfed,8,0,29.6,24.0,182617,0.67,Adequate irrigation and timely MSP sale kept income stable.,0
+F185,Meena Chauhan,Marathwada (MH),Cotton,10.1,Rainfed,2,1,48.6,25.4,639986,2.7,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F186,Balwinder Kaur,Telangana Deccan (TS),Chilli,1.4,Rainfed,4,0,27.1,19.1,56350,1.61,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F187,Anitha Patil,Punjab Plains (PB),Cotton,3.3,Rainfed,6,1,24.5,10.7,171106,1.38,Good soil moisture and stable market price this cycle.,0
+F188,Lakshmi Yadav,Bundelkhand (UP/MP),Tur (Pigeon Pea),8.7,Rainfed,4,0,52.0,26.5,290085,1.33,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F189,Suresh Reddy,Telangana Deccan (TS),Paddy (Rice),5.9,Rainfed,4,1,36.2,10.5,153728,1.3,Good soil moisture and stable market price this cycle.,0
+F190,Kamala Mohanty,Punjab Plains (PB),Paddy (Rice),8.2,Borewell,5,0,16.7,32.5,230277,0.8,Good soil moisture and stable market price this cycle.,0
+F191,Shanti Rao,Vidarbha (MH),Cotton,5.2,Borewell,2,0,56.2,16.8,162665,2.05,Borrowed from informal lender after consecutive yield drops; high household stress.,1
+F192,Devendra Reddy,Bundelkhand (UP/MP),Wheat,5.1,Borewell,6,1,32.5,14.7,90973,0.69,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F193,Devendra Chauhan,Cauvery Delta (TN),Groundnut,5.6,Rainfed,7,0,38.1,23.2,193711,1.26,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F194,Subhash Kaur,Marathwada (MH),Soybean,10.3,Rainfed,6,0,72.2,30.6,449744,2.3,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F195,Lakshmi Verma,Malwa Plateau (MP),Wheat,4.7,Canal/Drip,7,1,13.3,27.0,178239,1.0,Good soil moisture and stable market price this cycle.,0
+F196,Mahesh Sharma,Coastal Odisha (OD),Groundnut,9.2,Borewell,5,1,53.1,13.3,543182,2.11,Input prices increased; waiting for MSP procurement slot to open.,0
+F197,Lakshmi Reddy,Marathwada (MH),Soybean,5.8,Rainfed,4,1,50.1,24.8,213126,1.82,Heavy unseasonal waterlogging damaged standing harvest; no insurance payout yet.,1
+F198,Suresh Sharma,Telangana Deccan (TS),Paddy (Rice),7.3,Canal/Drip,7,1,2.0,27.1,109458,0.43,Adequate irrigation and timely MSP sale kept income stable.,0
+F199,Devendra Mohanty,Marathwada (MH),Soybean,11.8,Rainfed,7,0,52.8,31.7,309851,1.59,Heavy unseasonal waterlogging damaged standing harvest; no insurance payout yet.,1
+F200,Satish Singh,Telangana Deccan (TS),Paddy (Rice),9.5,Borewell,2,1,23.2,19.3,329533,1.37,Good soil moisture and stable market price this cycle.,0
+F201,Prakash Patel,Cauvery Delta (TN),Paddy (Rice),7.3,Rainfed,4,0,27.4,11.0,229482,1.53,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F202,Gurpreet Gowda,Bundelkhand (UP/MP),Mustard,8.7,Canal/Drip,7,1,42.1,29.4,245767,1.33,Yield lower than last year due to heat spells; managing through cooperative credit.,0
+F203,Usha Singh,Malwa Plateau (MP),Soybean,12.0,Rainfed,4,1,37.3,31.2,436892,2.05,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F204,Padma Mohanty,Telangana Deccan (TS),Cotton,2.6,Canal/Drip,8,1,33.9,13.7,148330,1.87,Input prices increased; waiting for MSP procurement slot to open.,0
+F205,Babu Jadhav,Coastal Odisha (OD),Paddy (Rice),6.8,Rainfed,8,1,60.5,18.6,207390,1.65,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F206,Satish Kaur,Telangana Deccan (TS),Cotton,9.9,Canal/Drip,3,1,31.4,25.3,311496,1.01,Partial rain deficit affected second crop; seeking irrigation subsidy.,0
+F207,Meena Deshmukh,Punjab Plains (PB),Wheat,9.3,Rainfed,6,0,2.0,30.3,174990,0.59,Adequate irrigation and timely MSP sale kept income stable.,0
+F208,Suresh Mohanty,Telangana Deccan (TS),Chilli,5.0,Rainfed,2,0,58.8,25.7,301402,2.56,Crop withered during flowering; local mandi offered far below MSP.,1
+F209,Padma Rao,Coastal Odisha (OD),Tur (Pigeon Pea),10.1,Borewell,5,0,46.0,22.1,315362,1.3,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F210,Arjun Murugan,Marathwada (MH),Soybean,3.5,Rainfed,3,0,56.0,12.4,194690,2.55,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F211,Subhash Patil,Bundelkhand (UP/MP),Tur (Pigeon Pea),5.6,Borewell,3,1,43.8,34.3,165379,0.95,Good soil moisture and stable market price this cycle.,0
+F212,Shanti Patel,Telangana Deccan (TS),Paddy (Rice),1.3,Rainfed,4,0,53.1,23.6,43050,1.23,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F213,Kishan Sharma,Bundelkhand (UP/MP),Wheat,4.7,Rainfed,7,0,51.6,12.1,161433,1.31,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F214,Savita Mohanty,Vidarbha (MH),Soybean,3.1,Borewell,2,0,34.4,30.4,98119,1.73,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F215,Kamala Gowda,Cauvery Delta (TN),Paddy (Rice),10.5,Rainfed,2,1,26.1,25.5,110573,0.41,Adequate irrigation and timely MSP sale kept income stable.,0
+F216,Harpreet Mohanty,Cauvery Delta (TN),Groundnut,3.8,Rainfed,5,0,20.0,12.0,76680,0.92,Good soil moisture and stable market price this cycle.,0
+F217,Lakshmi Jadhav,Coastal Odisha (OD),Tur (Pigeon Pea),8.8,Rainfed,5,0,76.0,26.8,133061,1.19,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F218,Balwinder Jadhav,Cauvery Delta (TN),Groundnut,9.8,Borewell,2,0,12.7,12.2,445380,1.18,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F219,Kavita Patil,Vidarbha (MH),Tur (Pigeon Pea),2.5,Rainfed,4,0,51.9,10.3,64217,1.08,Yield lower than last year due to heat spells; managing through cooperative credit.,1
+F220,Savita Kaur,Bundelkhand (UP/MP),Tur (Pigeon Pea),6.6,Canal/Drip,2,0,27.7,31.8,291441,1.22,Input prices increased; waiting for MSP procurement slot to open.,0
+F221,Nirmala Mohanty,Bundelkhand (UP/MP),Wheat,5.9,Canal/Drip,5,1,39.1,4.0,289440,1.71,Good soil moisture and stable market price this cycle.,0
+F222,Ramesh Chauhan,Punjab Plains (PB),Wheat,8.8,Canal/Drip,7,0,5.4,26.9,287901,1.15,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F223,Geeta Reddy,Cauvery Delta (TN),Sugarcane,9.8,Borewell,6,1,37.8,25.6,282403,1.2,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F224,Meena Deshmukh,Bundelkhand (UP/MP),Tur (Pigeon Pea),8.0,Rainfed,7,0,63.7,34.2,207721,1.2,Crop withered during flowering; local mandi offered far below MSP.,1
+F225,Arjun Naidu,Marathwada (MH),Sugarcane,2.5,Rainfed,4,1,56.7,43.6,53289,1.46,Crop withered during flowering; local mandi offered far below MSP.,1
+F226,Geeta Deshmukh,Bundelkhand (UP/MP),Mustard,4.2,Borewell,6,1,25.4,15.5,200541,1.3,Input prices increased; waiting for MSP procurement slot to open.,0
+F227,Harpreet Mohanty,Vidarbha (MH),Cotton,1.3,Borewell,6,0,42.0,33.4,68222,1.71,Input costs doubled while market rate fell; worried about next sowing season.,1
+F228,Gurpreet Patel,Coastal Odisha (OD),Paddy (Rice),9.8,Borewell,4,0,39.1,17.1,251264,1.14,Adequate irrigation and timely MSP sale kept income stable.,0
+F229,Satish Rao,Cauvery Delta (TN),Sugarcane,2.3,Rainfed,6,0,36.7,26.6,45367,1.09,Input prices increased; waiting for MSP procurement slot to open.,0
+F230,Lakshmi Jadhav,Malwa Plateau (MP),Soybean,9.9,Canal/Drip,7,0,13.8,11.5,252894,0.91,Adequate irrigation and timely MSP sale kept income stable.,0
+F231,Meena Singh,Coastal Odisha (OD),Paddy (Rice),3.2,Rainfed,2,0,37.3,12.0,71223,1.29,Adequate irrigation and timely MSP sale kept income stable.,0
+F232,Anitha Kaur,Punjab Plains (PB),Cotton,4.9,Rainfed,2,0,11.7,19.5,173857,1.08,Good soil moisture and stable market price this cycle.,0
+F233,Mahesh Patel,Bundelkhand (UP/MP),Wheat,5.2,Borewell,4,1,33.5,25.8,83841,0.87,Adequate irrigation and timely MSP sale kept income stable.,0
+F234,Gurpreet Gowda,Coastal Odisha (OD),Tur (Pigeon Pea),5.9,Borewell,6,0,50.2,18.7,169770,1.06,Good soil moisture and stable market price this cycle.,0
+F235,Kamala Naidu,Punjab Plains (PB),Paddy (Rice),9.9,Rainfed,7,0,10.0,25.9,460961,1.29,Good soil moisture and stable market price this cycle.,0
+F236,Kavita Yadav,Malwa Plateau (MP),Onion,1.4,Borewell,6,1,2.0,10.2,64050,1.83,Good soil moisture and stable market price this cycle.,0
+F237,Mahesh Yadav,Vidarbha (MH),Soybean,4.3,Rainfed,7,0,35.6,21.9,128156,0.99,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F238,Anitha Gowda,Cauvery Delta (TN),Groundnut,6.2,Rainfed,3,0,22.9,19.7,197798,0.96,Good soil moisture and stable market price this cycle.,0
+F239,Anitha Mohanty,Malwa Plateau (MP),Soybean,3.9,Rainfed,4,1,17.4,8.8,123982,0.98,Good soil moisture and stable market price this cycle.,0
+F240,Devendra Sharma,Marathwada (MH),Sugarcane,8.4,Rainfed,5,1,71.7,17.4,297552,1.92,Heavy unseasonal waterlogging damaged standing harvest; no insurance payout yet.,1
+F241,Rekha Murugan,Punjab Plains (PB),Cotton,6.2,Rainfed,6,0,10.1,19.3,267022,1.57,Yield lower than last year due to heat spells; managing through cooperative credit.,0
+F242,Kamala Yadav,Malwa Plateau (MP),Soybean,1.9,Rainfed,5,0,22.2,21.1,38835,0.73,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F243,Meena Verma,Punjab Plains (PB),Paddy (Rice),4.0,Rainfed,8,0,6.0,17.0,99860,0.57,Adequate irrigation and timely MSP sale kept income stable.,0
+F244,Harpreet Sharma,Vidarbha (MH),Soybean,9.6,Rainfed,7,1,70.8,13.7,309036,2.66,Heavy unseasonal waterlogging damaged standing harvest; no insurance payout yet.,1
+F245,Manoj Mohanty,Coastal Odisha (OD),Paddy (Rice),10.3,Rainfed,3,1,45.9,34.8,205958,1.27,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F246,Devendra Murugan,Malwa Plateau (MP),Soybean,7.6,Borewell,5,1,12.1,21.6,216985,1.15,Enrolled in crop insurance and diversified with pulses; manageable season.,0
+F247,Rekha Kaur,Vidarbha (MH),Soybean,5.1,Rainfed,4,1,45.0,35.7,303462,2.24,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F248,Kamala Singh,Coastal Odisha (OD),Groundnut,2.6,Borewell,7,1,35.7,10.1,99470,1.8,Adequate irrigation and timely MSP sale kept income stable.,0
+F249,Satish Reddy,Coastal Odisha (OD),Tur (Pigeon Pea),11.9,Rainfed,7,0,41.2,24.0,272568,1.12,Good soil moisture and stable market price this cycle.,0
+F250,Dinesh Kaur,Coastal Odisha (OD),Tur (Pigeon Pea),8.7,Rainfed,6,0,65.9,4.9,217008,1.81,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F251,Manoj Mohanty,Malwa Plateau (MP),Onion,7.3,Rainfed,6,0,27.6,23.6,354948,1.65,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F252,Devendra Gowda,Vidarbha (MH),Soybean,3.6,Rainfed,3,1,60.4,24.3,268464,3.0,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F253,Prakash Reddy,Vidarbha (MH),Soybean,5.4,Borewell,8,1,34.9,4.0,153812,1.12,Input prices increased; waiting for MSP procurement slot to open.,0
+F254,Rekha Rao,Bundelkhand (UP/MP),Mustard,10.4,Rainfed,6,0,70.7,39.9,493326,2.19,Borrowed from informal lender after consecutive yield drops; high household stress.,1
+F255,Rajesh Yadav,Telangana Deccan (TS),Cotton,3.6,Rainfed,4,0,47.1,11.2,201978,2.27,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F256,Mahesh Mohanty,Marathwada (MH),Cotton,7.5,Rainfed,7,1,69.9,26.5,217786,2.15,Unable to meet fertilizer and borewell debt payments after rain failed.,1
+F257,Anitha Deshmukh,Malwa Plateau (MP),Onion,7.3,Borewell,8,1,12.8,28.9,391512,2.03,Input prices increased; waiting for MSP procurement slot to open.,1
+F258,Harpreet Jadhav,Bundelkhand (UP/MP),Mustard,8.4,Borewell,2,1,52.9,17.2,279414,1.65,Yield lower than last year due to heat spells; managing through cooperative credit.,0
+F259,Mahesh Jadhav,Bundelkhand (UP/MP),Mustard,6.1,Canal/Drip,4,1,36.0,29.9,238419,1.59,Partial rain deficit affected second crop; seeking irrigation subsidy.,1
+F260,Suresh Reddy,Malwa Plateau (MP),Wheat,3.1,Borewell,5,1,31.6,29.9,121586,1.29,Good soil moisture and stable market price this cycle.,0

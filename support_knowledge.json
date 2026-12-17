@@ -1,0 +1,154 @@
+{
+  "schemes": [
+    {
+      "id": "pmfby",
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "category": "Climate & Crop Loss Protection",
+      "summary": "Comprehensive crop insurance covering yield loss from drought, flood, hailstorm, pests, and post-harvest losses at subsidized premiums (2% Kharif, 1.5% Rabi, 5% commercial/horticultural).",
+      "eligibility": "All farmers (loanee and non-loanee, tenant and sharecropper) growing notified crops in notified areas.",
+      "when_recommended": ["uninsured", "climate_stress", "crop_loss"],
+      "benefits": "Covers prevented sowing, standing crop loss, localized calamities, and post-harvest damage up to sum insured.",
+      "how_to_apply": "Apply via CSC (Common Service Centre), bank branch, or pmfby.gov.in; report crop loss within 72 hours via the Crop Insurance App or helpline 14447.",
+      "documents": ["Aadhaar Card", "Land Record (7/12 or RoR) / Tenancy Agreement", "Bank Passbook", "Sowing Certificate"]
+    },
+    {
+      "id": "pm_kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "category": "Direct Income Support",
+      "summary": "Direct income support of ₹6,000 per year transferred in three equal ₹2,000 installments directly into the farmer's bank account.",
+      "eligibility": "All landholding farmer families (subject to exclusion criteria for institutional/high-income taxpayers).",
+      "when_recommended": ["small_farmer", "economic_stress", "low_income"],
+      "benefits": "₹6,000/year unconditional liquidity to help cover urgent household or input expenses.",
+      "how_to_apply": "Register at pmkisan.gov.in, local Patwari/Revenue Officer, or nearest CSC with e-KYC.",
+      "documents": ["Aadhaar Card", "Bank Account linked with Aadhaar", "Land Ownership Papers"]
+    },
+    {
+      "id": "kcc_subvention",
+      "name": "Kisan Credit Card (KCC) & Modified Interest Subvention Scheme",
+      "category": "Credit & Debt Relief",
+      "summary": "Short-term crop loans up to ₹3 lakh at 7% interest, reduced to 4% effective interest on timely repayment, plus loan restructuring options during notified natural calamities.",
+      "eligibility": "Cultivators, tenant farmers, oral lessees, and SHG/JLG farmers.",
+      "when_recommended": ["high_debt", "economic_stress", "input_cost_spike"],
+      "benefits": "Replaces high-interest informal moneylender loans (often 24-60%) with 4-7% institutional credit and allows moratorium/restructuring during severe drought or flood.",
+      "how_to_apply": "Submit KCC application at any cooperative, regional rural, or commercial bank branch or via CSC.",
+      "documents": ["Aadhaar & PAN/Voter ID", "Land Cultivation Proof", "Passport Photo"]
+    },
+    {
+      "id": "pmksy",
+      "name": "PMKSY - Per Drop More Crop (Micro-Irrigation)",
+      "category": "Climate Resilience & Water",
+      "summary": "Provides 45% to 55% (up to 75%+ with state top-ups) subsidy for installing drip and sprinkler irrigation systems.",
+      "eligibility": "All categories of farmers, with higher subsidy priority for small and marginal farmers.",
+      "when_recommended": ["drought", "rainfed", "climate_stress"],
+      "benefits": "Cuts water usage by 30-50%, protects yields during dry spells, and reduces electricity/diesel pumping costs.",
+      "how_to_apply": "Apply through your State Agriculture/Horticulture Department portal or District Agriculture Office.",
+      "documents": ["Aadhaar Card", "Land Record", "Bank Details", "Water Source Proof"]
+    },
+    {
+      "id": "enam_msp",
+      "name": "e-NAM & MSP Procurement Support",
+      "category": "Market & Price Protection",
+      "summary": "Electronic National Agriculture Market (e-NAM) enables transparent competitive bidding across mandis, while state/NAFED MSP procurement protects against distress sales below MSP.",
+      "eligibility": "Any farmer with produce meeting Fair Average Quality (FAQ) norms.",
+      "when_recommended": ["price_drop", "economic_stress"],
+      "benefits": "Avoids middleman price cuts, enables quality assaying, and connects FPOs directly to buyers.",
+      "how_to_apply": "Register free at enam.gov.in or at your local APMC mandi gate; contact local FPO or procurement center for MSP slots.",
+      "documents": ["Aadhaar Card", "Bank Passbook", "Mandi Registration / Land Record"]
+    },
+    {
+      "id": "sdmf_relief",
+      "name": "State Disaster Response / Agricultural Input Subsidy",
+      "category": "Emergency Calamity Relief",
+      "summary": "Emergency per-hectare input subsidy and crop-damage compensation when crop loss exceeds 33% due to notified drought, unseasonal rain, hail, or flood.",
+      "eligibility": "Farmers in calamity-affected blocks/villages verified by joint revenue-agriculture crop loss survey (panchnama).",
+      "when_recommended": ["crop_loss", "flood", "drought", "critical_risk"],
+      "benefits": "Immediate cash relief to restart sowing in the next season and waive/defer short-term cooperative dues.",
+      "how_to_apply": "Ensure crop damage survey (e-crop/panchnama) is logged with local Village Revenue Officer / Tehsildar / Agriculture Officer within 7 days.",
+      "documents": ["Aadhaar", "Bank Passbook", "Land Record", "Damage Survey / Panchnama Receipt"]
+    }
+  ],
+  "advice": [
+    {
+      "id": "drought_mitigation",
+      "triggers": ["drought", "rainfall_deficit", "heatwave"],
+      "title": "Drought & Heat Stress Field Action",
+      "steps": [
+        "Apply organic mulching (crop residue/straw) around root zones to cut soil evaporation by 25-35%.",
+        "Switch to life-saving supplemental irrigation during critical flowering/grain-filling stages rather than uniform flooding.",
+        "For upcoming seasons, intercrop drought-tolerant pulses (tur/moong) or millets (jowar/bajra) alongside main cash crops to prevent 100% income loss."
+      ]
+    },
+    {
+      "id": "flood_recovery",
+      "triggers": ["flood", "excess_rain"],
+      "title": "Excess Rain & Waterlogging Recovery",
+      "steps": [
+        "Cut shallow surface drainage channels immediately to drain standing water within 24-48 hours and prevent root rot.",
+        "Report standing crop damage within 72 hours to PMFBY (14447) and your Village Agriculture Officer with geotagged photos.",
+        "Apply foliar nutrient spray (potassium/urea per KVK guidance) once water recedes to aid recovery."
+      ]
+    },
+    {
+      "id": "price_shock_strategy",
+      "triggers": ["price_drop", "low_mandi_price"],
+      "title": "Handling Crop Price Drops & Market Distress",
+      "steps": [
+        "Avoid panic selling immediately after harvest if storage is possible; check warehouse receipt loans (e-NWR) at 7% via banks/FPOs.",
+        "Compare prices across nearby APMC mandis on e-NAM or Kisan Rath before transporting produce.",
+        "Pool produce with a local Farmer Producer Organization (FPO) to negotiate bulk transport and better buyer rates."
+      ]
+    },
+    {
+      "id": "debt_management",
+      "triggers": ["high_debt", "economic_stress"],
+      "title": "Managing Farm Debt Safely",
+      "steps": [
+        "Do NOT take fresh informal loans at high monthly interest to pay old debt; approach your bank branch for formal KCC restructuring or calamity conversion.",
+        "Ask your bank manager specifically about RBI natural-calamity relief norms (repayment extension / moratorium when crop loss >= 33%).",
+        "Contact NABARD District Development Manager or State Farmer Commission if facing coercive recovery."
+      ]
+    }
+  ],
+  "helplines": [
+    {
+      "id": "kisan_call_centre",
+      "name": "Kisan Call Centre (Ministry of Agriculture)",
+      "number": "1800-180-1551",
+      "hours": "6:00 AM - 10:00 PM (All 7 days, 22 local languages)",
+      "category": "Agronomy & Schemes",
+      "description": "Free expert advice on crop stress, pests, weather advisories, and government schemes in your local language."
+    },
+    {
+      "id": "pmfby_helpline",
+      "name": "PMFBY Crop Insurance Helpline",
+      "number": "14447",
+      "hours": "24x7 / Business hours by state",
+      "category": "Crop Insurance",
+      "description": "Report crop damage within 72 hours, check claim status, or resolve insurance enrollment disputes."
+    },
+    {
+      "id": "pm_kisan_helpline",
+      "name": "PM-KISAN & Farmer Welfare Helpline",
+      "number": "155261 / 011-24300606",
+      "hours": "Mon-Sat, 9:30 AM - 6:00 PM",
+      "category": "Income Support",
+      "description": "Check PM-KISAN installment status, Aadhaar seeding, and beneficiary grievance redressal."
+    },
+    {
+      "id": "tele_manas",
+      "name": "Tele-MANAS Mental Health & Crisis Support",
+      "number": "14416 / 1800-891-4416",
+      "hours": "24x7 Free & Confidential (Multilingual)",
+      "category": "Emotional & Crisis Support",
+      "description": "Free, confidential 24/7 counseling and emotional support for stress, anxiety, or overwhelming crisis."
+    },
+    {
+      "id": "kiran_helpline",
+      "name": "KIRAN Mental Health Helpline",
+      "number": "1800-599-0019",
+      "hours": "24x7 Free & Confidential",
+      "category": "Emotional & Crisis Support",
+      "description": "24/7 toll-free mental health rehabilitation and crisis support helpline."
+    }
+  ]
+}

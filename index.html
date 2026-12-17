@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KisanSahay — AI Farmer Distress Prediction & Support Chatbot</title>
+  <style>
+    :root {
+      --bg: #f4f6f0;
+      --surface: #ffffff;
+      --surface-alt: #f9faf6;
+      --border: #dce3d5;
+      --text: #1c261c;
+      --muted: #5a695a;
+      --primary: #1f6f43;
+      --primary-dark: #155130;
+      --primary-soft: #e7f4ec;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --red: #b91c1c;
+      --red-soft: #fee2e2;
+      --orange: #c2410c;
+      --orange-soft: #ffedd5;
+      --blue: #1d4ed8;
+      --blue-soft: #dbeafe;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(24, 46, 28, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(120deg, #174e31, #226d43);
+      color: #fff;
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .brand h1 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+    .brand p { font-size: 0.8rem; opacity: 0.88; }
+
+    .header-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .helpline-banner {
+      background: #fff7ed;
+      border-bottom: 1px solid #fed7aa;
+      color: #7c2d12;
+      padding: 8px 24px;
+      font-size: 0.82rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .helpline-banner strong { color: #9a3412; }
+
+    main {
+      flex: 1;
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 1040px) {
+      main { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    /* Chat Container */
+    .chat-panel {
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 148px);
+      min-height: 580px;
+    }
+
+    .panel-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .panel-title { font-weight: 700; font-size: 0.98rem; display: flex; align-items: center; gap: 8px; }
+    .status-dot { width: 9px; height: 9px; border-radius: 50%; background: #16a34a; display: inline-block; }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { background: var(--bg); color: var(--text); }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: #fbfcf9;
+    }
+
+    .msg {
+      max-width: 88%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .msg.user { align-self: flex-end; align-items: flex-end; }
+    .msg.bot { align-self: flex-start; align-items: flex-start; }
+
+    .bubble {
+      padding: 11px 15px;
+      border-radius: 14px;
+      font-size: 0.91rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .msg.user .bubble {
+      background: var(--primary);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+
+    .msg.bot .bubble {
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .msg.bot.crisis .bubble {
+      background: #fff5f5;
+      border: 1.5px solid #fca5a5;
+    }
+
+    .bubble strong { font-weight: 700; }
+    .bubble code {
+      background: rgba(31, 111, 67, 0.1);
+      color: var(--primary-dark);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, monospace;
+      font-size: 0.85em;
+    }
+
+    /* Inline Assessment Card inside Chat */
+    .assessment-card {
+      width: 100%;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .assessment-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .risk-badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .risk-Critical { background: var(--red-soft); color: var(--red); }
+    .risk-High { background: var(--orange-soft); color: var(--orange); }
+    .risk-Moderate { background: var(--amber-soft); color: var(--amber); }
+    .risk-Low { background: var(--primary-soft); color: var(--primary); }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 10px 0;
+    }
+
+    .score-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+    }
+
+    .score-label { font-size: 0.75rem; color: var(--muted); font-weight: 600; }
+    .score-val { font-size: 1.05rem; font-weight: 700; margin: 2px 0 4px; }
+
+    .bar-track { height: 6px; background: #e5e7eb; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+
+    .mini-list { margin-top: 8px; padding-left: 16px; font-size: 0.83rem; color: var(--text); }
+    .mini-list li { margin-bottom: 3px; }
+
+    .scheme-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .scheme-chip {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #c6e6d3;
+      padding: 3px 8px;
+      border-radius: 7px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .quick-replies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding: 8px 18px 4px;
+      background: #fbfcf9;
+    }
+
+    .qr-btn {
+      background: var(--surface);
+      border: 1px solid #bdd4c4;
+      color: var(--primary-dark);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .qr-btn:hover { background: var(--primary-soft); border-color: var(--primary); }
+
+    .chat-input-bar {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      gap: 10px;
+    }
+
+    .chat-input-bar input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+    .chat-input-bar input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(31, 111, 67, 0.12); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    /* Right Support & Analytics Panel */
+    .side-panel {
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 148px);
+      min-height: 580px;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 12px 10px;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); background: var(--surface); }
+
+    .tab-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: none;
+    }
+    .tab-content.active { display: block; }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .stat-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 10px;
+      text-align: center;
+    }
+    .stat-box .num { font-size: 1.15rem; font-weight: 800; }
+    .stat-box .lbl { font-size: 0.7rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 4px; }
+    .form-group label { font-size: 0.76rem; font-weight: 700; color: var(--muted); }
+    .form-group select, .form-group input {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.85rem;
+      background: #fff;
+    }
+
+    .list-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      background: var(--surface-alt);
+    }
+
+    .list-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .link-btn {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #c6e6d3;
+      padding: 4px 9px;
+      border-radius: 7px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .link-btn:hover { background: #d4ecde; }
+
+    .section-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin: 14px 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-icon">KS</div>
+      <div>
+        <h1>KisanSahay — Farmer Distress Prediction & Support System</h1>
+        <p>AI Chatbot + Economic & Climate Stress Prediction + Government Schemes & Helplines</p>
+      </div>
+    </div>
+    <div class="header-badges" id="headerBadges">
+      <span class="pill">Loading ML Model...</span>
+    </div>
+  </header>
+
+  <div class="helpline-banner">
+    <div><strong>24/7 Toll-Free Farmer & Crisis Support:</strong> Kisan Call Centre <code>1800-180-1551</code> | PMFBY Crop Insurance <code>14447</code> | Tele-MANAS Emotional Support <code>14416</code></div>
+    <div>Type natural language or farmer IDs (e.g., <strong>F105</strong>) in the chatbot below.</div>
+  </div>
+
+  <main>
+    <!-- Primary Chatbot Panel -->
+    <section class="card chat-panel">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span class="status-dot"></span>
+          KisanSahay Support Chatbot
+        </div>
+        <button class="btn-ghost" id="resetChatBtn">New Session</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="quick-replies" id="quickReplies"></div>
+
+      <form class="chat-input-bar" id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Describe your crop, weather, loan stress — or ask 'Check farmer F105'..."
+          autocomplete="off"
+        />
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </section>
+
+    <!-- Secondary Support & Prediction Dashboard -->
+    <aside class="card side-panel">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="radarTab">At-Risk Radar</button>
+        <button class="tab-btn" data-tab="simTab">Live Risk Predictor</button>
+        <button class="tab-btn" data-tab="schemesTab">Schemes & Helplines</button>
+      </div>
+
+      <!-- Tab 1: At-Risk Farmers & Weather/Price Radar -->
+      <div class="tab-content active" id="radarTab">
+        <div class="stats-row" id="tierStats"></div>
+        <div class="section-title">Highest-Risk Farmers (Survey + Weather + Price ML)</div>
+        <div id="topFarmersList"></div>
+
+        <div class="section-title">Regional Weather Anomalies</div>
+        <div id="weatherList"></div>
+      </div>
+
+      <!-- Tab 2: Interactive Live Risk Predictor -->
+      <div class="tab-content" id="simTab">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="simRegion">Region</label>
+            <select id="simRegion"></select>
+          </div>
+          <div class="form-group">
+            <label for="simCrop">Primary Crop</label>
+            <select id="simCrop"></select>
+          </div>
+          <div class="form-group">
+            <label for="simIrrigation">Irrigation</label>
+            <select id="simIrrigation">
+              <option value="Rainfed">Rainfed</option>
+              <option value="Borewell">Borewell</option>
+              <option value="Canal/Drip">Canal/Drip</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="simInsured">PMFBY Crop Insurance</label>
+            <select id="simInsured">
+              <option value="0">Not Enrolled (0)</option>
+              <option value="1">Enrolled (1)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="simLoss">Crop Loss (%)</label>
+            <input type="number" id="simLoss" min="0" max="100" value="48" />
+          </div>
+          <div class="form-group">
+            <label for="simDebt">Debt-to-Income Ratio</label>
+            <input type="number" id="simDebt" min="0.1" max="4" step="0.1" value="1.6" />
+          </div>
+          <div class="form-group">
+            <label for="simAcres">Farm Size (Acres)</label>
+            <input type="number" id="simAcres" min="0.5" max="25" step="0.5" value="2.0" />
+          </div>
+          <div class="form-group">
+            <label for="simInputSpike">Input Cost Spike (%)</label>
+            <input type="number" id="simInputSpike" min="0" max="80" value="26" />
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; margin-bottom:14px;">
+          <button class="btn-primary" id="runSimBtn" style="flex:1;">Run Prediction Model</button>
+          <button class="btn-ghost" id="sendSimToChatBtn">Ask Chatbot About This Profile</button>
+        </div>
+        <div id="simResult"></div>
+      </div>
+
+      <!-- Tab 3: Schemes & Helplines Directory -->
+      <div class="tab-content" id="schemesTab">
+        <div class="section-title">Verified Support Helplines</div>
+        <div id="helplinesDir"></div>
+        <div class="section-title">Government Schemes</div>
+        <div id="schemesDir"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    const state = {
+      sessionId: "web-" + Math.random().toString(36).slice(2, 9),
+      overview: null,
+    };
+
+    const chatMessages = document.getElementById("chatMessages");
+    const quickRepliesEl = document.getElementById("quickReplies");
+    const chatForm = document.getElementById("chatForm");
+    const chatInput = document.getElementById("chatInput");
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function formatInlineMarkdown(text) {
+      let html = escapeHtml(text);
+      html = html.replace(/^### (.+)$/gm, "<strong>$1</strong>");
+      html = html.replace(/^## (.+)$/gm, "<strong style='font-size:1.03em;'>$1</strong>");
+      html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+      html = html.replace(/`([^`]+)`/g, "<code>$1</code>");
+      html = html.replace(/_([^_]+)_/g, "<em>$1</em>");
+      return html;
+    }
+
+    function renderAssessmentCard(a) {
+      const card = document.createElement("div");
+      card.className = "assessment-card";
+      const title = a.farmer_id ? `${a.farmer_id} — ${a.name}` : `${a.primary_crop} Farm Assessment`;
+      card.innerHTML = `
+        <div class="assessment-top">
+          <div>
+            <strong>${escapeHtml(title)}</strong>
+            <div style="font-size:0.78rem;color:var(--muted);">${escapeHtml(a.region)} | ${escapeHtml(a.primary_crop)}</div>
+          </div>
+          <span class="risk-badge risk-${escapeHtml(a.risk_tier)}">${escapeHtml(a.risk_tier)} Risk (${a.distress_pct}%)</span>
+        </div>
+        <div class="score-grid">
+          <div class="score-box">
+            <div class="score-label">Economic Stress</div>
+            <div class="score-val">${a.economic_stress_score}/100</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${a.economic_stress_score}%;background:#b45309;"></div></div>
+          </div>
+          <div class="score-box">
+            <div class="score-label">Climate Stress</div>
+            <div class="score-val">${a.climate_stress_score}/100</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${a.climate_stress_score}%;background:#1d4ed8;"></div></div>
+          </div>
+        </div>
+        <div style="font-size:0.78rem;font-weight:700;color:var(--muted);margin-top:6px;">Top Stress Drivers</div>
+        <ul class="mini-list">
+          ${(a.top_drivers || []).map(d => `<li>${escapeHtml(d)}</li>`).join("")}
+        </ul>
+        <div style="font-size:0.78rem;font-weight:700;color:var(--muted);margin-top:8px;">Matched Schemes</div>
+        <div class="scheme-chips">
+          ${(a.recommended_schemes || []).map(s => `<span class="scheme-chip">${escapeHtml(s.name)}</span>`).join("")}
+        </div>
+      `;
+      return card;
+    }
+
+    function appendMessage(role, text, options = {}) {
+      const wrapper = document.createElement("div");
+      wrapper.className = `msg ${role}` + (options.crisis ? " crisis" : "");
+
+      const bubble = document.createElement("div");
+      bubble.className = "bubble";
+      bubble.innerHTML = formatInlineMarkdown(text);
+      wrapper.appendChild(bubble);
+
+      if (options.assessment) {
+        wrapper.appendChild(renderAssessmentCard(options.assessment));
+      }
+
+      chatMessages.appendChild(wrapper);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function renderQuickReplies(replies) {
+      quickRepliesEl.innerHTML = "";
+      (replies || []).forEach(label => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "qr-btn";
+        btn.textContent = label;
+        btn.onclick = () => sendChat(label);
+        quickRepliesEl.appendChild(btn);
+      });
+    }
+
+    async function sendChat(message) {
+      const trimmed = message.trim();
+      if (!trimmed) return;
+      appendMessage("user", trimmed);
+      chatInput.value = "";
+      renderQuickReplies([]);
+
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: trimmed, session_id: state.sessionId }),
+        });
+        const data = await res.json();
+        appendMessage("bot", data.reply, {
+          assessment: data.assessment || null,
+          crisis: Boolean(data.crisis_alert),
+        });
+        renderQuickReplies(data.quick_replies || []);
+      } catch (err) {
+        appendMessage("bot", "Connection error reaching the prediction server. Please retry.");
+      }
+    }
+
+    chatForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      sendChat(chatInput.value);
+    });
+
+    document.getElementById("resetChatBtn").addEventListener("click", async () => {
+      await fetch("/api/chat/reset", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ session_id: state.sessionId }),
+      });
+      chatMessages.innerHTML = "";
+      await bootChatGreeting();
+    });
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    async function loadOverview() {
+      const res = await fetch("/api/overview");
+      const data = await res.json();
+      state.overview = data;
+
+      const m = data.model_metrics;
+      document.getElementById("headerBadges").innerHTML = `
+        <span class="pill">Model Accuracy: ${(m.accuracy * 100).toFixed(1)}%</span>
+        <span class="pill">F1: ${(m.f1_score * 100).toFixed(1)}%</span>
+        <span class="pill">${data.total_farmers} Surveyed Farmers</span>
+      `;
+
+      // Tier stats
+      const tc = data.tier_counts;
+      document.getElementById("tierStats").innerHTML = `
+        <div class="stat-box"><div class="num" style="color:var(--red);">${tc.Critical}</div><div class="lbl">Critical</div></div>
+        <div class="stat-box"><div class="num" style="color:var(--orange);">${tc.High}</div><div class="lbl">High</div></div>
+        <div class="stat-box"><div class="num" style="color:var(--amber);">${tc.Moderate}</div><div class="lbl">Moderate</div></div>
+        <div class="stat-box"><div class="num" style="color:var(--primary);">${tc.Low}</div><div class="lbl">Low</div></div>
+      `;
+
+      // Top farmers
+      const farmersEl = document.getElementById("topFarmersList");
+      farmersEl.innerHTML = data.top_farmers.slice(0, 8).map(f => `
+        <div class="list-item">
+          <div class="list-item-head">
+            <div>
+              <strong>${escapeHtml(f.farmer_id)} — ${escapeHtml(f.name)}</strong>
+              <div style="font-size:0.78rem;color:var(--muted);">${escapeHtml(f.region)} | ${escapeHtml(f.primary_crop)} | Loss: ${f.crop_loss_pct}%</div>
+            </div>
+            <span class="risk-badge risk-${escapeHtml(f.risk_tier)}">${escapeHtml(f.risk_tier)} (${f.distress_pct}%)</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
+            <span style="font-size:0.76rem;color:var(--muted);">Climate ${f.climate_stress_score} | Econ ${f.economic_stress_score}</span>
+            <button class="link-btn" onclick="sendChat('Check farmer ${escapeHtml(f.farmer_id)}')">Triage in Chat</button>
+          </div>
+        </div>
+      `).join("");
+
+      // Weather list
+      document.getElementById("weatherList").innerHTML = data.weather_regions.map(w => `
+        <div class="list-item">
+          <div class="list-item-head">
+            <strong>${escapeHtml(w.region)}</strong>
+            <span style="font-size:0.78rem;font-weight:700;">Deficit: ${w.rainfall_deficit_pct}%</span>
+          </div>
+          <div style="font-size:0.78rem;color:var(--muted);">
+            Drought: ${w.drought_index} | Flood: ${w.flood_risk_score} | Heatwaves: ${w.heatwave_days}d | Soil Moisture: ${w.soil_moisture_pct}%
+          </div>
+        </div>
+      `).join("");
+
+      // Simulator dropdowns
+      const regSel = document.getElementById("simRegion");
+      regSel.innerHTML = data.regions.map(r => `<option value="${escapeHtml(r)}">${escapeHtml(r)}</option>`).join("");
+      const cropSel = document.getElementById("simCrop");
+      cropSel.innerHTML = data.crops.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+
+      // Schemes & Helplines
+      document.getElementById("helplinesDir").innerHTML = data.helplines.map(h => `
+        <div class="list-item">
+          <div class="list-item-head">
+            <strong>${escapeHtml(h.name)}</strong>
+            <code>${escapeHtml(h.number)}</code>
+          </div>
+          <div style="font-size:0.78rem;color:var(--muted);">${escapeHtml(h.hours)} — ${escapeHtml(h.description)}</div>
+        </div>
+      `).join("");
+
+      document.getElementById("schemesDir").innerHTML = data.schemes.map(s => `
+        <div class="list-item">
+          <div class="list-item-head">
+            <strong>${escapeHtml(s.name)}</strong>
+            <span style="font-size:0.74rem;color:var(--primary);font-weight:700;">${escapeHtml(s.category)}</span>
+          </div>
+          <div style="font-size:0.79rem;margin-bottom:4px;">${escapeHtml(s.benefits)}</div>
+          <div style="font-size:0.75rem;color:var(--muted);"><strong>Apply:</strong> ${escapeHtml(s.how_to_apply)}</div>
+        </div>
+      `).join("");
+    }
+
+    function getSimProfile() {
+      return {
+        region: document.getElementById("simRegion").value,
+        primary_crop: document.getElementById("simCrop").value,
+        irrigation_type: document.getElementById("simIrrigation").value,
+        insurance_enrolled: Number(document.getElementById("simInsured").value),
+        crop_loss_pct: Number(document.getElementById("simLoss").value),
+        debt_to_income_ratio: Number(document.getElementById("simDebt").value),
+        farm_size_acres: Number(document.getElementById("simAcres").value),
+        input_cost_spike_pct: Number(document.getElementById("simInputSpike").value),
+      };
+    }
+
+    async function runSimulator() {
+      const profile = getSimProfile();
+      const res = await fetch("/api/predict", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(profile),
+      });
+      const pred = await res.json();
+      const container = document.getElementById("simResult");
+      container.innerHTML = "";
+      container.appendChild(renderAssessmentCard(pred));
+    }
+
+    document.getElementById("runSimBtn").addEventListener("click", runSimulator);
+    document.getElementById("sendSimToChatBtn").addEventListener("click", () => {
+      const p = getSimProfile();
+      const insText = p.insurance_enrolled ? "insured" : "no insurance";
+      const prompt = `Assess my ${p.primary_crop} farm in ${p.region}, ${p.farm_size_acres} acres, ${p.irrigation_type}, ${p.crop_loss_pct}% crop loss, ${p.debt_to_income_ratio}x debt, ${insText}`;
+      sendChat(prompt);
+    });
+
+    async function bootChatGreeting() {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: "hi", session_id: state.sessionId }),
+      });
+      const data = await res.json();
+      appendMessage("bot", data.reply);
+      renderQuickReplies(data.quick_replies || []);
+    }
+
+    (async function init() {
+      await loadOverview();
+      await runSimulator();
+      await bootChatGreeting();
+    })();
+  </script>
+</body>
+</html>

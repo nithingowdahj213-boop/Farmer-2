@@ -1,0 +1,25 @@
+crop,region,msp_per_quintal,mandi_price_per_quintal,price_drop_pct,price_volatility_idx,demand_trend
+Cotton,Vidarbha (MH),7121,5743,19.4,0.67,Weak
+Cotton,Marathwada (MH),7121,5578,21.7,0.69,Weak
+Cotton,Punjab Plains (PB),7121,5787,18.7,0.74,Weak
+Cotton,Telangana Deccan (TS),7121,5858,17.7,0.68,Weak
+Soybean,Vidarbha (MH),4892,4025,17.7,0.6,Declining
+Soybean,Marathwada (MH),4892,3959,19.1,0.65,Declining
+Soybean,Malwa Plateau (MP),4892,3897,20.3,0.62,Declining
+Wheat,Bundelkhand (UP/MP),2275,2216,2.6,0.28,Stable
+Wheat,Malwa Plateau (MP),2275,2141,5.9,0.29,Stable
+Wheat,Punjab Plains (PB),2275,2244,1.4,0.23,Stable
+Paddy (Rice),Punjab Plains (PB),2300,2192,4.7,0.34,Stable
+Paddy (Rice),Cauvery Delta (TN),2300,2113,8.1,0.29,Stable
+Paddy (Rice),Telangana Deccan (TS),2300,2218,3.6,0.3,Stable
+Paddy (Rice),Coastal Odisha (OD),2300,2070,10.0,0.28,Stable
+Tur (Pigeon Pea),Vidarbha (MH),7550,7626,-1.0,0.39,Steady
+Tur (Pigeon Pea),Bundelkhand (UP/MP),7550,7602,-0.7,0.4,Steady
+Tur (Pigeon Pea),Coastal Odisha (OD),7550,7442,1.4,0.43,Steady
+Sugarcane,Marathwada (MH),340,312,8.2,0.31,Delayed Payment
+Sugarcane,Cauvery Delta (TN),340,323,5.0,0.31,Delayed Payment
+Onion,Malwa Plateau (MP),2100,1327,36.8,0.89,Volatile Crash
+Mustard,Bundelkhand (UP/MP),5650,5295,6.3,0.36,Moderate
+Groundnut,Cauvery Delta (TN),6783,5879,13.3,0.46,Soft
+Groundnut,Coastal Odisha (OD),6783,5808,14.4,0.45,Soft
+Chilli,Telangana Deccan (TS),14500,10455,27.9,0.74,Declining
